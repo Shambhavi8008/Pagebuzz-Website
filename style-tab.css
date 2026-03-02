@@ -1,0 +1,217 @@
+@media (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .container {
+        width: 100%;
+        padding: 0 16px;
+    }
+
+    .hero-section {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: auto;
+        gap: 24px;
+    }
+
+    /* REMOVE DESKTOP OFFSETS */
+    .hero-heading,
+    .hero-content,
+    .contact,
+    .title-name {
+        margin-left: 0 !important;
+        right: auto !important;
+        left: auto !important;
+        text-align: center;
+    }
+
+    .hero-heading {
+        font-size: 24px;
+        width: 100%;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 100%;
+        font-size: 14px;
+        padding: 0 10px;
+    }
+
+    /* CENTER BUTTON */
+    .contact {
+        position: static;
+        margin: 16px auto;
+        padding: 10px 24px;
+    }
+
+    /* FIX RIGHT IMAGE STACK */
+    .right-img,
+    .up-img,
+    .down-img {
+        position: static;
+        width: 80%;
+        max-width: 260px;
+        margin: auto;
+    }
+
+    .down-img {
+        transform: rotate(180deg);
+        margin-top: 16px;
+    }
+
+    /* FIX BOXES */
+    .b1,
+    .b2,
+    .b4 {
+        position: static;
+        width: 90%;
+        height: 90px;
+        margin: 12px auto;
+    }
+
+    .b3 {
+        position: static;
+        margin: 12px auto;
+    }
+
+    /* PLAY BUTTON */
+    .play {
+        position: static;
+        font-size: 36px;
+        margin: 10px auto;
+        display: block;
+    }
+
+    /* EMAIL */
+    .email {
+        position: static;
+        margin: 10px auto;
+    }
+
+    /* REMOVE NEGATIVE MARGINS */
+    .about-us {
+        margin-top: 0;
+    }
+
+    /* -------- Awards Section -------- */
+    .awards-section {
+        flex-direction: column;
+        gap: 16px;
+        margin-top: 40px;
+        padding: 16px;
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .diamond-2 {
+        font-size: 22px;
+    }
+
+    /* -------- Elipse Section -------- */
+    .elipse-section {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 40px;
+    }
+
+    .elipse-photo {
+        position: static;
+        margin: 0 auto 20px;
+        width: 80%;
+        max-width: 260px;
+    }
+
+    .elipse-box {
+        position: static;
+        width: 85%;
+        max-width: 300px;
+        height: 360px;
+        margin: auto;
+        border-radius: 24px;
+    }
+
+    /* -------- Digital Transformation -------- */
+    .digital-transformation {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        margin-top: 40px;
+        padding: 0 16px;
+    }
+
+    .about-us-line {
+        position: static;
+        justify-content: center;
+        margin: 20px auto;
+    }
+
+    .digital-about-us {
+        font-size: 14px;
+    }
+
+    .heading {
+        font-size: 28px;
+        margin: 16px 0 8px;
+        white-space: normal;
+        justify-content: center;
+    }
+
+    .content {
+        width: 100%;
+        max-width: 100%;
+        font-size: 14px;
+        margin: 0;
+        text-align: center;
+        padding: 0 10px;
+    }
+
+  /* -------- Digital Box Section -------- */
+  .digital-container {
+    margin-left: 0;
+    margin-top: 30px;
+    align-items: center;
+  }
+
+  .digital-row {
+    font-size: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .word {
+    font-size: 14px;
+  }
+
+  /* -------- Our Services -------- */
+  .service-heading {
+    font-size: 36px;
+    margin: 40px auto 20px;
+    text-align: center;
+  }
+
+  .see-circle {
+    width: 80px;
+    height: 80px;
+    font-size: 14px;
+    margin: 10px auto 30px;
+  }
+
+  .service-box {
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .number-1 {
+    font-size: 14px;
+  }
+}

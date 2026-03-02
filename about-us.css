@@ -1,0 +1,885 @@
+* {
+  font-family: sans-serif;
+  color: rgb(255, 255, 255);
+}
+
+body {
+  background-color: #151414;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 10px;
+  padding-top: 0;
+}
+
+/* image section */
+.front-photo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  width: 100%;
+  opacity: 0.6;
+  margin-top: -40%;
+}
+
+.blur-photo {
+  position: relative;
+  z-index: 2;
+  opacity: 0.5;
+  margin-top: -4%;
+}
+
+.hero-image {
+  width: 70%;
+  height: auto;
+  object-fit: cover;
+  position: relative;
+  z-index: 0;
+  opacity: 1;
+  margin-bottom: 5%;
+}
+
+.hero-2 {
+  margin-left: -6%;
+  z-index: 1;
+  opacity: 1;
+}
+
+/* about us */
+.about-us {
+  width: 100%;
+  text-align: center;
+  z-index: 3;
+  margin-bottom: 10%;
+}
+
+.title-name {
+  font-size: 35px;
+  font-weight: 500;
+  margin-top: -40%;
+  position: relative;
+  right: 45%;
+  z-index: 3;
+  background-color: transparent;           
+}
+
+.navbar {
+  font-size: 16px;
+  font-weight: 500;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  position: relative;
+  z-index: 3;
+  background-color: transparent;
+  box-sizing: border-box;
+  top: -30px;
+}
+
+.email {
+  border: 2px solid rgb(32, 37, 37);
+  background-color: rgb(32, 37, 37);
+  border-radius: 50px;
+  width: 120px;
+  height: 40px;
+  z-index: 4;
+  position: relative;
+  left: 93%;
+  top: -65px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about {
+  padding: 20px;
+  font-size: 90px;
+  font-weight: 400;
+  margin-top: -4%;
+  margin-left: 38%;
+  z-index: 4;
+  position: relative;
+  background-color: transparent;
+  background: none;
+  margin-bottom: 20%;
+}
+
+/* elipse photo section*/
+.elipse-section {
+  position: relative;
+}
+
+.elipse-photo {
+  position: absolute;
+  margin-top: -5%;
+  margin-left: 5%;
+  background-size: cover;
+  background-position: center;
+}
+
+.elipse-box {
+  border-radius: 40px;
+  position: relative;
+  height: 500px;
+  width: 460px;
+  margin-left: 15%;
+  margin-top: -70%;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.elipse-box img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+
+/* digital-transformation section */
+.digital-transformation {
+  display: flex;
+  justify-content: center;
+  text-align: left;
+}
+
+.about-us-line {
+  display: flex;
+  position: absolute;
+  left: 57%;
+  top: 100%;
+  align-items: center;
+  gap: 8px;
+  z-index: 0;
+  margin-bottom: 10%;
+}
+
+.dash {
+  width: 20px;
+  height: 6px;
+  background-color: #1FD372;
+  border-radius: 100px;
+  position: relative;
+}
+
+.digital-about-us {
+  font-size: 16px;
+  font-weight: 400;
+  margin-top: 3%;
+  white-space: nowrap;
+  background-color: transparent;
+  background: none;
+}
+
+.heading {
+  font-size: 50px;
+  font-weight: 100;
+  margin-top: 23%;
+  margin-left: 57%;
+  z-index: 1;
+  display: flex;
+  white-space: nowrap;
+}
+
+.content {
+  font-size: 18px;
+  font-weight: 300;
+  color: #929292;
+  text-align: left;
+  width: 460px;
+  height: auto;
+  margin-left: 57%;
+  border: 2px solid transparent;
+}
+
+/* digital box section */
+.digital-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  margin-top: 20px;
+  margin-left: 35%;
+  margin-top: 3%;
+}
+
+.digital-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+}
+
+.word {
+  padding: 0 5px;
+  font-size: 17px;
+}
+
+.diamond {
+  color: #1FD372;
+  font-size: 15px;
+}
+
+/* vision section */
+.vision {
+  font-size: 90px;
+  margin-top: 10%;
+  margin-left: 10%;
+  margin-bottom: 8%;
+}
+
+.vision-content {
+  font-size: 36px;
+  border: 1px solid rgb(32, 37, 37);
+  width: 73%;
+  display: flex;
+  justify-content: center;
+  text-align: left;
+  border-radius: 30px;
+  padding: 50px 50px;
+  margin-left: 10%;
+  margin-top: -2%;
+}
+
+.quote {
+  font-size: 190px;
+  border: 2px solid #1FD372;
+  background-color: #1FD372;
+  box-sizing: border-box;
+  border-radius: 60px;
+  width: 120px;
+  height: 120px;
+  margin-left: 73%;
+  margin-top: -10%;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  top: 20px;
+  left: 4%;
+}
+
+/* mission section */
+.mission {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10%;
+  gap: 15px;
+  margin-left: 2%;
+}
+
+.dash-1 {
+  border: 2px solid #1FD372;
+  background-color: #1FD372;
+  border-radius: 60px;
+  width: 17px;
+  height: 2px;
+}
+
+.our-mission {
+  font-size: 18px;
+}
+
+.transforming-heading {
+  font-size: 48px;
+  font-weight: 400;
+  text-align: center;
+  margin-left: 3%;
+  margin-top: 1%;
+}
+
+/* transforming cards */
+.transformation-container {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  align-items: center;
+}
+
+.row {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 8%;
+  margin-left: 1%;
+}
+
+.card {
+  border: 2px solid rgb(37, 32, 32);
+  border-radius: 20px;
+  width: 350px;
+  height: 220px;
+  text-align: center;
+  position: relative;
+  padding: 70px 20px 10px 20px;
+}
+
+.circle {
+  width: 100px;
+  height: 100px;
+  background-color: white;
+  border-radius: 50px;
+  position: absolute;
+  top: -20%;
+  right: 39%;
+  display: flex;
+  justify-content: baseline;
+  align-items: center;
+  z-index: 1;
+}
+
+.diamond-1 {
+  width: 20px;
+  height: 20px;
+  color: #1FD372;
+  background-color: transparent;
+  border: none;
+  font-size: 50px;
+  position: absolute;
+  margin-right: 45%;
+  margin-top: 20%;
+}
+
+.title-1 {
+  font-size: 70px;
+  font-weight: 100;
+}
+
+.transformation-container p {
+  color: #929292;
+}
+
+/* experties section */
+.expertise {
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  gap: 10px;
+  margin-left: 13%;
+  margin-top: 10%;
+}
+
+.dash-2 {
+  width: 20px;
+  height: 6px;
+  background-color: #1FD372;
+  border-radius: 100px;
+}
+
+.expert-heading {
+  font-size: 48px;
+  font-weight: 400;
+  margin-left: 13%;
+}
+
+.expert-content {
+  font-size: 16px;
+  color: #929292;
+  font-weight: 300;
+  margin-left: 13%;
+  width: 480px;
+  border: 2px solid transparent;
+}
+
+.bar-section {
+  width: 30%;
+  margin: 50px auto;
+  margin-left: 13%;
+  font-size: 20px;
+}
+
+.bar-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.bar-container {
+  width: 100%;
+  height: 20px;
+  background-color: rgb(32, 37, 37);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.bar-fill-one {
+  width: 98%;
+  height: 100%;
+  background-color: #1FD372;
+}
+
+.bar-fill-two {
+  width: 95%;
+  height: 100%;
+  background-color: #1FD372;
+}
+
+.bar-fill-three {
+  width: 90%;
+  height: 100%;
+  background-color: #1FD372;
+}
+
+/* expert-photo */
+.expert-section {
+  position: relative;
+}
+
+.expert-photo {
+  position: absolute;
+  top: 20%;
+  margin-top: -35%;
+  margin-left: 53%;
+  background-size: cover;
+  background-position: center;
+}
+
+.expert-box {
+  border-radius: 40px;
+  position: relative;
+  height: 548px;
+  width: 447px;
+  margin-left: 15%;
+  margin-top: -78%;
+  z-index: 1;
+}
+
+.expert-box img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 40px;
+}
+
+/* our team section */
+.our-team {
+  font-size: 40px;
+  font-weight: 200px;
+  text-align: center;
+  margin-top: 10%;
+
+}
+
+.our-team p {
+  font-size: 16px;
+  color: #929292;
+  text-align: center;
+  border: 2px solid transparent;
+  width: 794px;
+  height: 44px;
+  margin-left: 25%;
+  margin-top: -2%;
+}
+
+/* our team card section */
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.card-row {
+  border: 2px solid rgb(32, 37, 37);
+  width: 555px;
+  height: 554px;
+  margin: 20px;
+  border-radius: 20px;
+  padding-bottom: 20px;
+  overflow: hidden;
+}
+
+.card-row-2 {
+  width: 555px;
+  height: 554px;
+  margin: 20px;
+  border-radius: 20px;
+  padding-bottom: 20px;
+  overflow: hidden;
+}
+
+.inner-box {
+  border: 2px solid transparent;
+  border-radius: 20px;
+  height: 440px;
+  object-fit: cover;
+  background: rgb(32, 37, 37);
+  padding: 0px;
+  margin: 20px;
+  overflow: hidden;
+}
+
+.inner-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  padding: 0 20px;
+  margin-top: 8%;
+}
+
+.name-role {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: transparent;
+}
+
+.name-role .name {
+  font-weight: 500;
+  font-size: 22px;
+  text-align: left;
+}
+
+.name-role .role {
+  font-size: 14px;
+  color: #929292;
+}
+
+.linkedin {
+  border: 1px solid white;
+  padding: 5px 14px;
+  border-radius: 20px;
+  color: white;
+  font-size: 13px;
+  margin-top: 3%;
+  background-color: transparent;
+}
+
+/* buzz stats */
+.buzz-stats {
+  font-size: 95px;
+  margin-left: 35%;
+  margin-top: 70px;
+  margin-bottom: 30px;
+}
+
+.box-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.box {
+  width: 550px;
+  height: 340px;
+  background-color: transparent;
+  border: 2px solid rgb(32, 37, 37);
+  border-radius: 40px;
+  padding: 40px;
+  box-sizing: border-box;
+  text-align: center;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.box-3 {
+  display: flex;
+  justify-content: center;
+}
+
+.box-3 .box {
+  margin: 0 auto;
+}
+
+.number-line {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 5px;
+  padding-bottom: 15px;
+}
+
+.number {
+  font-size: 90px;
+  font-weight: 100;
+  color: white;
+}
+
+.plus {
+  font-size: 70px;
+  font-weight: 100;
+  color: #1FD372;
+}
+
+.heading-stat {
+  font-size: 28px;
+  margin: 10px 0;
+}
+
+.heading-content {
+  font-size: 16px;
+  opacity: 0.6;
+  line-height: 1.4;
+}
+
+/* know us better section */
+.know-us-better h1 {
+  font-size: 96px;
+  font-weight: 400;
+  display: flex;
+  justify-content: center;
+  text-align: left;
+  margin-top: 10%;
+  margin-left: 2%;
+}
+
+.know-us-better p {
+  border: 2px solid transparent;
+  width: 800px;
+  font-size: 16px;
+  font-weight: 300;
+  text-align: center;
+  justify-content: center;
+  margin-left: 23%;
+  margin-top: -2%;
+  color: #929292;
+}
+
+.know-us-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 5%;
+  margin-left: 1%;
+
+}
+
+.know-us {
+  border: 2px solid #1E1E21;
+  border-radius: 20px;
+  margin: 2px auto;
+  width: 70%;
+  height: 70px;
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.number-1 {
+  font-size: 18px;
+  color: #929292;
+  font-weight: 300;
+}
+
+.title {
+  font-size: 40px;
+  font-weight: 400;
+  padding: 20px;
+}
+
+.option {
+  font-size: 18px;
+  font-weight: 500;
+  border: 1px solid #1E1E21;
+  border-radius: 60px;
+  width: 200px;
+  height: 20px;
+  padding: 20px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* double box for call */
+.outer {
+  border: 1px solid #1FD372;
+  border-radius: 30px;
+  width: 1200px;
+  height: 580px;
+  background-color: #151414;
+  margin-left: 10%;
+  margin-top: 8%;
+}
+
+.inner {
+  border: 1px solid #151414;
+  background-color: #1E1E21;
+  border-radius: 30px;
+  width: 1100px;
+  height: 480px;
+  z-index: -1;
+  margin-top: 4%;
+  margin-left: 4%;
+}
+
+.available-line {
+  display: flex;
+  justify-content: center;
+  background-color: transparent;
+  gap: 10px;
+  width: 100%;
+  margin-left: 0;
+  margin-top: 5%;
+}
+
+.available {
+  font-size: 16px;
+  font-weight: 400px;
+  background-color: transparent;
+}
+
+.dash-3 {
+  border: 2px solid #1FD372;
+  background-color: #1FD372;
+  border-radius: 60px;
+  width: 18px;
+  height: 2px;
+  margin-top: 5px;
+}
+
+.intrested-section {
+  display: block;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-top: 5%;
+  margin-left: 4%;
+  background-color: transparent;
+}
+
+.intrested-heading {
+  font-size: 64px;
+  font-weight: 400;
+  background-color: transparent;
+}
+
+.intrested-content {
+  border: 1px solid transparent;
+  width: 60%;
+  font-size: 16px;
+  font-weight: 300;
+  color: #6f6464;
+  margin-left: 20%;
+  background-color: transparent;
+  white-space: normal;
+}
+
+.call {
+  background-color: #1FD372;
+  border-radius: 60px;
+  width: 240px;
+  height: 40px;
+  padding-top: 15px;
+  font-size: 18px;
+  margin-top: 2%;
+  margin-left: 37%;
+}
+
+/* last content */
+
+.footer-container {
+  position: relative;
+  width: 95%;
+  text-align: center;
+  padding: 50px 20px;
+  color: white;
+  overflow: hidden;
+}
+
+.pagebuzz,
+.content-end,
+.social-icon,
+.last-content,
+.copyright,
+.design {
+  position: relative;
+  z-index: 1;
+  background-color: transparent;
+  margin-left: 5%;
+}
+
+.pagebuzz h1 {
+  font-size: 80px;
+  font-weight: 600;
+  margin-top: 10%;
+  background-color: transparent;
+}
+
+.content-end {
+  font-size: 16px;
+  font-weight: 100;
+  margin-top: 20px;
+  color: #ccc;
+}
+
+.social-icon {
+  border: 1px solid white;
+  border-radius: 30px;
+  padding: 5px 10px;
+  margin: 0 5px;
+  font-size: 14px;
+  font-weight: 100;
+  display: inline-block;
+}
+
+.last-content {
+  margin-top: 20px;
+}
+
+.copyright,
+.design {
+  font-size: 16px;
+  font-weight: 300;
+  margin-top: 10%;
+  color: white;
+}
+
+.design {
+  margin-top: 1%;
+  margin-bottom: 10%;
+}
+
+.last-photo {
+  background-image: url("photos/Ellipse\ BG\ down.png");
+  position: absolute;
+  top: 0;
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+
+/*links and design*/
+a {
+  text-decoration: none;
+}
+
+a:hover,
+a .email:hover,
+.vision-content:hover {
+  color: #9c9ca1;
+  box-shadow: 0 0 40px 10px #1e1d1d;
+}
+
+.card-row:hover,
+.know-us:hover,
+.box:hover,
+.card:hover {
+  color: white;
+  background-color: #252424;
+  box-shadow: 0 0 30px 6px #1e1d1d;
+  transform: translateY(-12px);
+}
+
+a .call:hover {
+  background-color: #04331a;
+}
